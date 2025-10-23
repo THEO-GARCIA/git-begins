@@ -6,3 +6,5 @@ git commit -m
 "Message clair"
 
 git push
+
+git pull
