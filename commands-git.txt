@@ -1,0 +1,8 @@
+git clone [URL]
+
+git add [fichier]
+
+git commit -m
+"Message clair"
+
+git push
